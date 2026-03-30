@@ -1,5 +1,10 @@
 # Montreal Restaurant Scraper
 
+
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Web Scraping](https://img.shields.io/badge/Web-Scraping-green)
+![BeautifulSoup](https://img.shields.io/badge/Library-BeautifulSoup-orange)
+
 A Python web scraping project that collects restaurant data in Montreal from Yellow Pages Canada.
 
 This project automatically extracts restaurant names and addresses and stores them in a CSV dataset.
@@ -96,7 +101,33 @@ Future improvements could include:
 - Performing data analysis
 
 ---
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/Nada-ch12/Montreal_restaurant_scraper.git
+
+Navigate to the project folder:
+
+cd Montreal_restaurant_scraper
+
+Install required libraries:
+
+pip install requests beautifulsoup4
+
+
+
+## How to Run
+
+Run the scraper with:
+
+python restaurants_scraper.py
+
+The script will collect restaurant data and store it in a CSV file.
+
+
 
 ## Author
 
-Computer Science student learning web scraping and data extraction using Python.
+Nada Chiki  
+Computer Science student at Université de Montréal interested in software development, data extraction and web scraping using Python.
